@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedGemma 4B Chat Interface</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>MedGemma 4B Medical Assistant</h1>
+            <p>Ask medical questions and get AI-powered responses</p>
+        </header>
+        
+        <div class="chat-container">
+            <div class="chat-history" id="chatHistory">
+                <div class="message system-message">
+                    <div class="message-content">
+                        Welcome to MedGemma 4B! Ask any medical question and I'll do my best to help.
+                    </div>
+                </div>
+            </div>
+            
+            <div class="input-container">
+                <div class="input-area">
+                    <input type="text" id="userInput" placeholder="Type your medical question here..." autocomplete="off">
+                    <button id="sendButton">Send</button>
+                </div>
+                <div class="loading" id="loadingIndicator" style="display: none;">
+                    <div class="spinner"></div>
+                    <span>Generating response...</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="{{ url_for('static', filename='js/chat.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+# Core dependencies for MedGemma 4B
+transformers>=4.50.0
+torch>=2.0.0
+accelerate>=0.20.0
+
+# Image processing
+Pillow>=9.0.0
+
+# For downloading images in examples
+requests>=2.28.0
+
+# Optional but recommended
+numpy>=1.21.0
+tqdm>=4.64.0
+
+# Web interface dependencies
+Flask>=2.0.0
